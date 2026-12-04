@@ -1,0 +1,14 @@
+{
+    "rows": 11750,
+    "minimum": 17.31,
+    "maximum": 9049.1,
+    "mean": 239.97242978723403,
+    "median": 160.755,
+    "standard_deviation": 330.2119554360847,
+    "raw_price_skewness": 11.559774445739004,
+    "log_price_skewness": 0.2074936255678119,
+    "iqr_lower_bound": -239.14125,
+    "iqr_upper_bound": 638.56875,
+    "iqr_outlier_candidates": 496,
+    "valid_positive_outliers_removed": 0
+}

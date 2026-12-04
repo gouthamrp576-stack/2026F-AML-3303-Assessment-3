@@ -1,0 +1,42 @@
+{
+    "random_state": 42,
+    "split_method": "GroupShuffleSplit",
+    "group_column": "host_id",
+    "total_rows": 16760,
+    "total_unique_hosts": 11097,
+    "requested_proportions": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "splits": [
+        {
+            "split": "train",
+            "rows": 11750,
+            "row_percentage": 70.1074,
+            "unique_hosts": 7767,
+            "raw_features": 31
+        },
+        {
+            "split": "validation",
+            "rows": 2493,
+            "row_percentage": 14.8747,
+            "unique_hosts": 1665,
+            "raw_features": 31
+        },
+        {
+            "split": "test",
+            "rows": 2517,
+            "row_percentage": 15.0179,
+            "unique_hosts": 1665,
+            "raw_features": 31
+        }
+    ],
+    "host_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
+    "listing_id_overlap": 0,
+    "all_valid_rows_preserved": true
+}

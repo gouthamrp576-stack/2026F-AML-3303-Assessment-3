@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and AWS credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*.pem
+
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+*.csv.gz
+
+# MLflow tracking and artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+*.sqlite
+*.sqlite3
+
+# Serialized models
+*.pkl
+*.pickle
+*.joblib
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

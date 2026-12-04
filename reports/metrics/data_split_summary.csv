@@ -1,0 +1,4 @@
+split,rows,row_percentage,unique_hosts,raw_features
+train,11750,70.1074,7767,31
+validation,2493,14.8747,1665,31
+test,2517,15.0179,1665,31

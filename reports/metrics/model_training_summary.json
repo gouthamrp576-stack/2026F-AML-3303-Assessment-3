@@ -1,0 +1,45 @@
+{
+    "status": "SUCCESS",
+    "batch_id": "0dc358dab0b24730b2480bbf37182d37",
+    "experiment_name": "StayWise-Airbnb-Price-Prediction",
+    "experiment_id": "4",
+    "tracking_uri": "http://127.0.0.1:5000",
+    "completed_at_utc": "2026-12-04T05:32:21.786002+00:00",
+    "planned_experiments": 12,
+    "successful_experiments": 12,
+    "failed_experiments": 0,
+    "training_rows": 11750,
+    "validation_rows": 2493,
+    "test_set_used": false,
+    "selection_metric": "val_rmse",
+    "dataset_sha256": "7db4b338bfb024c13a154f183b53c5416fbd6e134640255cc267edb6325d551b",
+    "split_hashes": {
+        "train": "d6e7dcd3e4c7664ac24ae6e6cdbaf68b54620f19b7a45ea3872af246c9b7bc81",
+        "validation": "5f621194b395fcb129d058384ed45b897fe9db9ad8f45dc9d3e9df09037842e6"
+    },
+    "total_execution_seconds": 139.78657860006206,
+    "best_baseline_model": {
+        "run_name": "12-LightGBM-Log",
+        "model_type": "LightGBM",
+        "target_transform": "log1p",
+        "run_id": "1a555611abae488bb322bcee2c025784",
+        "model_uri": "models:/m-522db55ca2af4c30ac8561726224d7d6",
+        "validation_rmse": 239.07430319443938,
+        "validation_mae": 66.62516293622643,
+        "validation_r2": 0.34729852942647543,
+        "training_rmse": 224.02422508327552,
+        "parameters": {
+            "colsample_bytree": 0.8,
+            "learning_rate": 0.05,
+            "max_depth": -1,
+            "min_child_samples": 20,
+            "n_estimators": 300,
+            "num_leaves": 31,
+            "objective": "regression",
+            "reg_alpha": 0.1,
+            "reg_lambda": 1.0,
+            "subsample": 0.8,
+            "subsample_freq": 1
+        }
+    }
+}

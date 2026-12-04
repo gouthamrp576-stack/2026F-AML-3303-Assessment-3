@@ -1,0 +1,7 @@
+column,missing_percentage,comparable_numeric_rows,pearson_correlation_with_price,decision
+price_quote_total_price,24.00453514739229,16757,0.5615273414997224,EXCLUDE_FROM_MODEL
+price_quote_price_per_night,24.00453514739229,16757,0.9999999999999998,EXCLUDE_FROM_MODEL
+price_quote_raw,17.755102040816325,0,,EXCLUDE_FROM_MODEL
+price_quote_checkin_date,17.755102040816325,0,,EXCLUDE_FROM_MODEL
+price_quote_checkout_date,17.755102040816325,0,,EXCLUDE_FROM_MODEL
+estimated_revenue_l365d,23.990929705215418,16760,0.4141459794306617,EXCLUDE_FROM_MODEL

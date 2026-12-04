@@ -1,0 +1,5 @@
+room_type,total_listings,valid_price_listings,missing_or_invalid_prices,valid_price_percentage
+Entire home/apt,14965,11335,3630,75.74340126962913
+Hotel room,60,58,2,96.66666666666667
+Private room,6997,5344,1653,76.37558953837359
+Shared room,28,23,5,82.14285714285714

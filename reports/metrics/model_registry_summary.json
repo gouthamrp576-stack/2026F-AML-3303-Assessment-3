@@ -1,0 +1,13 @@
+{
+    "status": "READY",
+    "registered_model_name": "StayWise-Airbnb-Price-Predictor",
+    "registered_version": "1",
+    "alias": "champion",
+    "registered_version_uri": "models:/StayWise-Airbnb-Price-Predictor/1",
+    "registered_alias_uri": "models:/StayWise-Airbnb-Price-Predictor@champion",
+    "source_model_uri": "models:/m-481b8034e74f402086890fc53b0bbf8a",
+    "source_run_id": "4f8a4ba2bda947ae8ca2fce1faff2764",
+    "evaluation_run_id": "2b289b792587425fbb59d457ce0edb7f",
+    "registered_version_verified": true,
+    "alias_inference_verified": true
+}

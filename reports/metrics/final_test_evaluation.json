@@ -1,0 +1,161 @@
+{
+    "status": "SUCCESS",
+    "completed_at_utc": "2026-12-04T06:00:05.822443+00:00",
+    "selected_model": {
+        "run_name": "14-LightGBM-Log-Slow-Learning",
+        "model_type": "LightGBM",
+        "target_transform": "log1p",
+        "experiment_phase": "tuning",
+        "run_id": "4f8a4ba2bda947ae8ca2fce1faff2764",
+        "model_uri": "models:/m-481b8034e74f402086890fc53b0bbf8a",
+        "parameters": {
+            "colsample_bytree": 0.8,
+            "learning_rate": 0.025,
+            "max_depth": -1,
+            "min_child_samples": 20,
+            "n_estimators": 650,
+            "num_leaves": 31,
+            "objective": "regression",
+            "reg_alpha": 0.1,
+            "reg_lambda": 2.0,
+            "subsample": 0.8,
+            "subsample_freq": 1
+        },
+        "training_rmse": 222.22351097050077,
+        "validation_rmse": 238.89801928371133,
+        "validation_mae": 66.2962588951053,
+        "validation_r2": 0.34826072691579235,
+        "validation_rmsle": 0.368061815461815,
+        "training_seconds": 7.493340699933469,
+        "transformed_features": 248,
+        "rmse_improvement_vs_dummy_pct": 19.275811023285293,
+        "mae_improvement_vs_dummy_pct": 57.163569291287466,
+        "rmse_improvement_vs_best_baseline_pct": 0.07373603451838726
+    },
+    "evaluation_run_id": "2b289b792587425fbb59d457ce0edb7f",
+    "dataset_sha256": "7db4b338bfb024c13a154f183b53c5416fbd6e134640255cc267edb6325d551b",
+    "split_hashes": {
+        "train": "d6e7dcd3e4c7664ac24ae6e6cdbaf68b54620f19b7a45ea3872af246c9b7bc81",
+        "validation": "5f621194b395fcb129d058384ed45b897fe9db9ad8f45dc9d3e9df09037842e6",
+        "test": "0c7ab52ac3a5eda8f0c2630a9cad24f88ad4d9dfbeb7e3a9af174364a95d6928"
+    },
+    "training_rows": 11750,
+    "validation_rows": 2493,
+    "test_rows": 2517,
+    "test_unique_hosts": 1665,
+    "host_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
+    "listing_id_overlap": 0,
+    "test_set_used_for_model_selection": false,
+    "additional_training_performed": false,
+    "test_metrics": {
+        "mae": 70.76338923148046,
+        "mse": 67002.97119414307,
+        "rmse": 258.84932140946995,
+        "r2": 0.34278537887741245,
+        "rmsle_clipped": 0.37298179284126104,
+        "median_absolute_error": 28.7152847285102,
+        "mean_prediction_bias": -23.92752911152776,
+        "negative_predictions": 0,
+        "negative_prediction_percentage": 0.0
+    },
+    "dummy_test_metrics": {
+        "mae": 162.16974851689363,
+        "mse": 101950.41498607291,
+        "rmse": 319.2967506663244,
+        "r2": -4.957455072451822e-06,
+        "rmsle_clipped": 0.908724965168964,
+        "median_absolute_error": 132.25242978723404,
+        "mean_prediction_bias": -0.7109234110178553,
+        "negative_predictions": 0,
+        "negative_prediction_percentage": 0.0
+    },
+    "improvements_vs_dummy": {
+        "rmse_improvement_vs_dummy_pct": 18.931426370832064,
+        "mae_improvement_vs_dummy_pct": 56.36461801375437
+    },
+    "test_prediction_seconds": 0.6265382000710815,
+    "error_analysis": {
+        "total_test_predictions": 2517,
+        "predictions_within_25": 1159,
+        "predictions_within_50": 1669,
+        "predictions_within_100": 2112,
+        "within_25_percentage": 46.04688120778705,
+        "within_50_percentage": 66.30909813269766,
+        "within_100_percentage": 83.90941597139452,
+        "median_absolute_error": 28.7152847285102,
+        "p90_absolute_error": 141.42241452666224,
+        "p95_absolute_error": 218.63332767024534,
+        "p99_absolute_error": 593.6974974661802,
+        "maximum_absolute_error": 7764.837222289791,
+        "overpredicted_listings": 1346,
+        "underpredicted_listings": 1171
+    },
+    "feature_importance_method": "LightGBM split gain",
+    "top_10_features": [
+        {
+            "rank": 1,
+            "feature": "skewed__minimum_nights",
+            "importance": 23157.88725323975,
+            "importance_percentage": 18.988448444749082
+        },
+        {
+            "rank": 2,
+            "feature": "numeric__accommodates",
+            "importance": 17183.75633892417,
+            "importance_percentage": 14.089923996980508
+        },
+        {
+            "rank": 3,
+            "feature": "numeric__is_long_term_listing",
+            "importance": 15078.418624609709,
+            "importance_percentage": 12.363639720272438
+        },
+        {
+            "rank": 4,
+            "feature": "categorical__room_type_Entire home/apt",
+            "importance": 12960.479840636253,
+            "importance_percentage": 10.627023120975872
+        },
+        {
+            "rank": 5,
+            "feature": "categorical__room_type_Private room",
+            "importance": 12489.3748767972,
+            "importance_percentage": 10.240737782417114
+        },
+        {
+            "rank": 6,
+            "feature": "numeric__bathroom_count",
+            "importance": 8794.063528418541,
+            "importance_percentage": 7.210745095317909
+        },
+        {
+            "rank": 7,
+            "feature": "numeric__distance_to_downtown_km",
+            "importance": 5866.83030089736,
+            "importance_percentage": 4.810542666714826
+        },
+        {
+            "rank": 8,
+            "feature": "numeric__bedrooms",
+            "importance": 2508.5855087935925,
+            "importance_percentage": 2.0569297225638676
+        },
+        {
+            "rank": 9,
+            "feature": "skewed__number_of_reviews_ltm",
+            "importance": 2371.861302167177,
+            "importance_percentage": 1.9448218899155458
+        },
+        {
+            "rank": 10,
+            "feature": "skewed__host_listings_count",
+            "importance": 1469.3451007008553,
+            "importance_percentage": 1.204798321500576
+        }
+    ],
+    "validation_test_rmse_difference": 19.951302125758616
+}

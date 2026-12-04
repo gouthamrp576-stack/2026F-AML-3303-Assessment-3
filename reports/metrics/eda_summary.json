@@ -1,0 +1,126 @@
+{
+    "dataset_metadata": {
+        "source": "AWS S3",
+        "s3_uri": "s3://staywise-airbnb-aml3303-2026-gk/airbnb/raw_data/listings.csv",
+        "aws_region": "us-east-1",
+        "bucket": "staywise-airbnb-aml3303-2026-gk",
+        "object_key": "airbnb/raw_data/listings.csv",
+        "content_length_bytes": 62956198,
+        "content_length_mb": 62.9562,
+        "content_type": "text/csv",
+        "last_modified": "2026-12-04T03:42:42+00:00",
+        "etag": "\"fc42b0dffc8e282a7b55971e8a048cb8-4\"",
+        "server_side_encryption": "AES256",
+        "sha256": "7db4b338bfb024c13a154f183b53c5416fbd6e134640255cc267edb6325d551b",
+        "retrieved_at_utc": "2026-12-04T04:48:15.975974+00:00"
+    },
+    "original_rows": 22050,
+    "original_columns": 90,
+    "duplicate_rows": 0,
+    "completely_missing_columns": [
+        "neighborhood_overview",
+        "host_since",
+        "host_response_time",
+        "host_thumbnail_url",
+        "host_acceptance_rate",
+        "host_response_rate",
+        "host_verifications",
+        "neighbourhood",
+        "host_total_listings_count",
+        "host_neighbourhood",
+        "calendar_updated",
+        "instant_bookable",
+        "neighbourhood_group_cleansed",
+        "bathrooms"
+    ],
+    "target_analysis": {
+        "total_listings": 22050,
+        "missing_original_price": 5290,
+        "unparseable_price": 0,
+        "non_finite_price": 0,
+        "zero_price": 0,
+        "negative_price": 0,
+        "valid_positive_prices": 16760,
+        "excluded_target_rows": 5290,
+        "mean": 239.5344480906921,
+        "median": 161.0,
+        "std": 323.7021385036677,
+        "minimum": 17.31,
+        "maximum": 9049.1,
+        "q1": 90.0,
+        "q3": 310.0,
+        "iqr": 220.0,
+        "iqr_lower_bound": -240.0,
+        "iqr_upper_bound": 640.0,
+        "iqr_outlier_count": 698,
+        "iqr_outlier_percentage": 4.164677804295943,
+        "skewness": 11.83011226127725
+    },
+    "categorical_analysis": {
+        "room_type": {
+            "unique_categories": 4
+        },
+        "property_type": {
+            "unique_categories": 54
+        },
+        "neighbourhood_cleansed": {
+            "unique_categories": 140
+        },
+        "host_is_superhost": {
+            "unique_categories": 2
+        },
+        "host_identity_verified": {
+            "unique_categories": 2
+        },
+        "has_availability": {
+            "unique_categories": 2
+        }
+    },
+    "bathroom_analysis": {
+        "original_numeric_bathrooms_missing": 22050,
+        "bathrooms_text_missing": 42,
+        "numeric_bathroom_count_extracted": 21931,
+        "unresolved_bathroom_count": 119
+    },
+    "amenities_analysis": {
+        "total_listings": 22050,
+        "successfully_parsed": 22050,
+        "unparsed_or_missing": 0,
+        "unique_amenities": 4889,
+        "mean_amenities_per_parsed_listing": 36.07514739229025,
+        "median_amenities_per_parsed_listing": 38.0
+    },
+    "review_and_host_analysis": {
+        "unique_hosts": 14544,
+        "listings_without_reviews": 4286,
+        "listings_with_reviews": 17764,
+        "missing_ratings": 4286,
+        "zero_reviews_missing_rating": 4286,
+        "positive_reviews_missing_rating": 0,
+        "hosts_with_multiple_listings": 2812,
+        "maximum_listings_per_host_in_dataset": 155
+    },
+    "data_leakage_analysis": {
+        "comparable_rows": 16757,
+        "prices_matching_within_one_cent": 16757,
+        "matching_percentage": 100.0,
+        "mean_absolute_difference": 0.0,
+        "excluded_columns": [
+            "price_quote_total_price",
+            "price_quote_price_per_night",
+            "price_quote_raw",
+            "price_quote_checkin_date",
+            "price_quote_checkout_date",
+            "estimated_revenue_l365d"
+        ]
+    },
+    "notes": [
+        "Raw dataset preserved.",
+        "Diagnostic features exist in memory only.",
+        "No permanent rows or columns removed.",
+        "No imputation or encoding performed.",
+        "No outliers permanently removed.",
+        "Full dataset statistics are descriptive.",
+        "Model preprocessing will be fitted on training data."
+    ]
+}

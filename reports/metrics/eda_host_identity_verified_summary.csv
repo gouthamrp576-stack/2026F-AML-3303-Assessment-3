@@ -1,0 +1,3 @@
+host_identity_verified,total_listings,priced_listings,mean_price,median_price,min_price,max_price,price_coverage_percentage
+t,21654,16467,237.5327,161.0,17.31,9049.1,76.046
+f,396,293,352.0333,170.75,30.5,6742.4,73.9899

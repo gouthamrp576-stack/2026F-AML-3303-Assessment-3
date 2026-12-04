@@ -1,0 +1,9 @@
+column,missing_count,minimum,median,maximum,int32_max_count,greater_than_365_days,greater_than_1125_days
+minimum_nights,51,1.0,28.0,1125.0,0,19,0
+maximum_nights,51,1.0,365.0,2147483647.0,1,7189,4
+minimum_minimum_nights,51,1.0,28.0,1125.0,0,19,0
+maximum_minimum_nights,51,1.0,28.0,1125.0,0,21,0
+minimum_maximum_nights,51,1.0,365.0,2147483647.0,1,7050,4
+maximum_maximum_nights,51,1.0,365.0,2147483647.0,1,7189,4
+minimum_nights_avg_ntm,0,1.0,28.0,1125.0,0,19,0
+maximum_nights_avg_ntm,0,1.0,365.0,2147483647.0,1,7181,4

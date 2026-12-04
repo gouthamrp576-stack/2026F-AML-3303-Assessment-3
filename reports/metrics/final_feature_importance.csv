@@ -1,0 +1,249 @@
+rank,feature,importance,importance_percentage
+1,skewed__minimum_nights,23157.88725323975,18.988448444749082
+2,numeric__accommodates,17183.75633892417,14.089923996980508
+3,numeric__is_long_term_listing,15078.418624609709,12.363639720272438
+4,categorical__room_type_Entire home/apt,12960.479840636253,10.627023120975872
+5,categorical__room_type_Private room,12489.3748767972,10.240737782417114
+6,numeric__bathroom_count,8794.063528418541,7.210745095317909
+7,numeric__distance_to_downtown_km,5866.83030089736,4.810542666714826
+8,numeric__bedrooms,2508.5855087935925,2.0569297225638676
+9,skewed__number_of_reviews_ltm,2371.861302167177,1.9448218899155458
+10,skewed__host_listings_count,1469.3451007008553,1.204798321500576
+11,skewed__reviews_per_month,1389.102545246482,1.139002957240517
+12,numeric__latitude,1226.876252040267,1.0059845358602155
+13,numeric__host_account_age_months,1182.8469083309174,0.9698824116060194
+14,numeric__longitude,1125.709065258503,0.9230318947363114
+15,numeric__is_shared_bathroom,1117.113930374384,0.9159842623751198
+16,numeric__host_experience_months,1067.778408035636,0.8755313051523911
+17,numeric__amenities_count,1010.1278359889984,0.828260373087346
+18,numeric__bathrooms_per_guest,964.002654120326,0.7904397537734907
+19,numeric__has_elevator,898.4579747319221,0.7366960010820531
+20,numeric__has_dishwasher,851.9994772970676,0.6986020776720568
+21,skewed__maximum_nights,683.2225960791111,0.5602124623920897
+22,numeric__bedrooms_per_guest,553.1058165132999,0.4535224291622001
+23,categorical__property_type_Private room in home,518.3055136799812,0.4249877122864332
+24,numeric__review_scores_location,500.515075430274,0.410400335820698
+25,numeric__review_scores_cleanliness,427.4866527915001,0.35052024299903056
+26,skewed__number_of_reviews,415.90880335867405,0.3410269159674151
+27,numeric__review_scores_rating,313.73405842483044,0.25724812149814613
+28,numeric__review_scores_value,297.6331400871277,0.24404607701000686
+29,numeric__missingindicator_maximum_nights_unlimited,261.4066572487354,0.21434195529159905
+30,numeric__has_gym,258.00865826010704,0.2115557456557501
+31,numeric__beds_per_guest,239.54076677560806,0.19641288734998777
+32,numeric__review_scores_communication,217.66464221477509,0.17847542790682666
+33,numeric__is_private_bathroom,214.58766278624535,0.17595244018323727
+34,numeric__has_refrigerator,211.37212976813316,0.17331584461348082
+35,numeric__has_tv,205.26593144237995,0.1683090307001884
+36,numeric__beds,198.41337279975414,0.1626902341719379
+37,numeric__review_scores_accuracy,195.19732838869095,0.16005321928246635
+38,numeric__review_scores_checkin,190.92274312675,0.15654824747819715
+39,skewed__number_of_reviews_l30d,163.65128703415394,0.13418685360989197
+40,numeric__has_free_parking,155.0571081340313,0.12714000511350768
+41,numeric__has_hot_tub,153.34551300108433,0.12573657242619724
+42,categorical__property_type_Entire condo,149.1256792396307,0.12227649444289312
+43,categorical__property_type_Room in hotel,145.3363718688488,0.1191694291538809
+44,numeric__has_pool,134.58206710219383,0.11035137250701736
+45,categorical__host_is_superhost_f,126.0575971454382,0.10336168227653134
+46,categorical__neighbourhood_cleansed_Annex,123.08511404693127,0.10092437694501882
+47,numeric__has_self_checkin,122.43883444368839,0.10039445611101211
+48,numeric__has_fire_extinguisher,118.11022908985615,0.0968451902086397
+49,categorical__property_type_Entire rental unit,112.83019831776619,0.09251579733241812
+50,numeric__has_air_conditioning,85.99322187900543,0.07051065766022875
+51,numeric__missingindicator_beds,82.65102151036263,0.06777020043725317
+52,numeric__has_long_term_stays,82.41178025305271,0.06757403313448461
+53,numeric__has_oven,81.60971835255623,0.06691637767219955
+54,categorical__property_type_Private room in rental unit,79.99482510983944,0.06559223627934378
+55,categorical__property_type_Entire home,78.352822214365,0.06424586616423394
+56,numeric__has_private_entrance,76.64215041697025,0.06284319057144333
+57,categorical__neighbourhood_cleansed_Waterfront Communities-The Island,71.80972647666931,0.058880815599575434
+58,numeric__has_workspace,65.3810299038887,0.053609567315814045
+59,categorical__property_type_Private room in condo,64.11546701192856,0.052571861437692075
+60,numeric__has_carbon_monoxide_alarm,60.521582305431366,0.04962503413348076
+61,numeric__missingindicator_is_long_term_listing,53.989054426550865,0.04426864874799379
+62,categorical__host_identity_verified_f,44.48417943716049,0.036475069535167506
+63,numeric__has_reviews,43.79028210043907,0.03590610425520916
+64,numeric__has_microwave,41.32161411643028,0.03388190514632907
+65,categorical__neighbourhood_cleansed_York University Heights,40.40770798921585,0.033132542340034044
+66,categorical__neighbourhood_cleansed_Black Creek,40.23294597864151,0.03298924518206782
+67,categorical__property_type_Entire guest suite,38.38569611310959,0.03147458158375898
+68,categorical__neighbourhood_cleansed_Willowdale East,34.97341841459274,0.02867666403416085
+69,numeric__has_bathtub,29.180508136749268,0.023926732533371662
+70,categorical__neighbourhood_cleansed_Niagara,29.09672686457634,0.023858035577129743
+71,numeric__has_paid_parking,27.441086873412132,0.02250048364367829
+72,categorical__neighbourhood_cleansed_Kensington-Chinatown,27.40396784245968,0.022470047671784475
+73,numeric__has_smoke_alarm,25.092638701200485,0.020574859489990976
+74,categorical__neighbourhood_cleansed_Downsview-Roding-CFB,24.111110031604767,0.019770049174790305
+75,categorical__property_type_Private room in townhouse,23.99429300427437,0.01967426435311484
+76,numeric__has_heating,23.595201015472412,0.019347026485030904
+77,categorical__property_type_Entire bungalow,23.25348389148712,0.019066833481216412
+78,numeric__has_washer,23.091775074601173,0.018934239367646287
+79,categorical__host_is_superhost_t,23.087254151701927,0.018930532409819942
+80,categorical__host_has_profile_pic_f,21.131003975868225,0.01732649335381094
+81,categorical__neighbourhood_cleansed_Mimico (includes Humber Bay Shores),20.53484310209751,0.01683766767240997
+82,numeric__has_dryer,19.857142210006714,0.016281982764296158
+83,categorical__neighbourhood_cleansed_Rockcliffe-Smythe,17.35312892496586,0.014228802064000914
+84,categorical__neighbourhood_cleansed_Church-Yonge Corridor,17.093786045908928,0.014016152316006465
+85,categorical__neighbourhood_cleansed_infrequent_sklearn,16.708653017878532,0.01370036018146698
+86,categorical__property_type_Entire loft,16.126009091734886,0.013222617802283532
+87,categorical__neighbourhood_cleansed_The Beaches,14.603439033031464,0.011974177357477245
+88,categorical__neighbourhood_cleansed_Weston-Pellam Park,13.037825927138329,0.010690443508159175
+89,categorical__neighbourhood_cleansed_Kennedy Park,12.46154597401619,0.010217919306795716
+90,categorical__neighbourhood_cleansed_Trinity-Bellwoods,10.3728649020195,0.008505292743783848
+91,numeric__has_kitchen,10.10776400566101,0.008287921674993634
+92,numeric__has_wifi,10.046371057629585,0.008237582159310796
+93,categorical__property_type_Entire townhouse,9.090758085250854,0.007454021575362948
+94,categorical__neighbourhood_cleansed_Bay Street Corridor,8.90110194683075,0.007298511888005068
+95,categorical__neighbourhood_cleansed_High Park North,8.701584964990616,0.007134916742986245
+96,categorical__neighbourhood_cleansed_South Riverdale,8.502337962388992,0.006971542969062097
+97,categorical__neighbourhood_cleansed_Yonge-Eglinton,8.421310037374496,0.006905103636324283
+98,categorical__neighbourhood_cleansed_Old East York,8.049130976200104,0.006599933184544993
+99,categorical__neighbourhood_cleansed_Agincourt South-Malvern West,7.25040403008461,0.005945012238091893
+100,skewed__missingindicator_maximum_nights,6.935857981443405,0.005687098320349355
+101,categorical__neighbourhood_cleansed_Parkwoods-Donalda,6.310268044471741,0.005174142102200464
+102,numeric__missingindicator_beds_per_guest,6.213813036680222,0.005095053240480969
+103,categorical__neighbourhood_cleansed_Dorset Park,5.986340939998627,0.004908536131505358
+104,categorical__neighbourhood_cleansed_Woburn,5.879301995038986,0.004820768907072476
+105,categorical__neighbourhood_cleansed_Rouge,5.462015986442566,0.004478612743416409
+106,categorical__property_type_Private room in bungalow,5.460896983742714,0.00447769521044618
+107,categorical__neighbourhood_cleansed_University,4.908203989267349,0.004024511277188139
+108,categorical__property_type_Private room in guest suite,4.871513977646828,0.003994427082266772
+109,categorical__neighbourhood_cleansed_Willowdale West,4.795379042625427,0.003931999785998804
+110,categorical__neighbourhood_cleansed_Junction Area,4.7020280212163925,0.0038554560565166535
+111,categorical__neighbourhood_cleansed_Bendale,4.310673043131828,0.0035345621967404323
+112,categorical__neighbourhood_cleansed_Clairlea-Birchmount,3.9890209287405014,0.003270821617797516
+113,categorical__neighbourhood_cleansed_Birchcliffe-Cliffside,3.943004995584488,0.003233090577620362
+114,categorical__neighbourhood_cleansed_High Park-Swansea,3.884989097714424,0.0031855200944569026
+115,numeric__rating_missing,3.584991931915283,0.0029395356203960874
+116,categorical__neighbourhood_cleansed_Palmerston-Little Italy,3.2232890725135803,0.0026429551930470118
+117,categorical__neighbourhood_cleansed_Victoria Village,3.207456022500992,0.002629972788797457
+118,categorical__neighbourhood_cleansed_Danforth,3.168099030852318,0.0025977017876180762
+119,categorical__neighbourhood_cleansed_Lawrence Park South,3.0825210213661194,0.0025275315858478095
+120,categorical__neighbourhood_cleansed_Danforth East York,3.0033140182495117,0.0024625853289334454
+121,categorical__neighbourhood_cleansed_North St.James Town,2.886156991124153,0.0023665217223883916
+122,categorical__neighbourhood_cleansed_Cabbagetown-South St.James Town,2.1965060085058212,0.0018010382659264157
+123,categorical__neighbourhood_cleansed_Little Portugal,2.183340013027191,0.0017902427290263565
+124,categorical__host_has_profile_pic_t,2.0396880507469177,0.001672454441609748
+125,categorical__neighbourhood_cleansed_Moss Park,2.0095760077238083,0.001647763891463366
+126,categorical__neighbourhood_cleansed_Dovercourt-Wallace Emerson-Junction,1.7963190078735352,0.0014729025363295005
+127,categorical__neighbourhood_cleansed_Wychwood,1.7753280103206635,0.001455690842081322
+128,categorical__neighbourhood_cleansed_Ionview,1.5914959758520126,0.0013049566636638597
+129,categorical__neighbourhood_cleansed_Woodbine Corridor,1.551052987575531,0.0012717951930408377
+130,categorical__neighbourhood_cleansed_Islington-City Centre West,1.4990120232105255,0.0012291238924142366
+131,categorical__host_identity_verified_t,1.4910630583763123,0.0012226060910581365
+132,categorical__neighbourhood_cleansed_Princess-Rosethorn,1.48157998919487,0.0012148303916482252
+133,categorical__neighbourhood_cleansed_Weston,1.3930090069770813,0.001142206083948999
+134,categorical__neighbourhood_cleansed_Alderwood,1.221651017665863,0.0010017000736186861
+135,categorical__neighbourhood_cleansed_Wexford/Maryvale,1.0313010215759277,0.0008456214535059523
+136,categorical__neighbourhood_cleansed_Corso Italia-Davenport,0.9435819983482361,0.000773695714686676
+137,categorical__neighbourhood_cleansed_Stonegate-Queensway,0.9425889998674393,0.0007728814996310392
+138,categorical__neighbourhood_cleansed_St.Andrew-Windfields,0.8332109749317169,0.0006831963325530328
+139,categorical__neighbourhood_cleansed_South Parkdale,0.830595999956131,0.0006810521681495519
+140,categorical__property_type_infrequent_sklearn,0.7619480192661285,0.0006247638449569479
+141,categorical__neighbourhood_cleansed_Regent Park,0.6983729898929596,0.0005726351186001452
+142,categorical__neighbourhood_cleansed_Caledonia-Fairbank,0.6250340044498444,0.0005125003779457715
+143,categorical__neighbourhood_cleansed_Highland Creek,0.6197789907455444,0.0005081914979642183
+144,categorical__neighbourhood_cleansed_O'Connor-Parkview,0.6153649985790253,0.0005045722186330372
+145,categorical__neighbourhood_cleansed_Oakwood Village,0.37707799673080444,0.0003091873633494115
+146,categorical__neighbourhood_cleansed_Broadview North,0.2928600013256073,0.00024013231327579216
+147,categorical__neighbourhood_cleansed_Newtonbrook East,0.27911901473999023,0.00022886530897148216
+148,categorical__neighbourhood_cleansed_Roncesvalles,0.2578499913215637,0.00021142564574855782
+149,categorical__neighbourhood_cleansed_Lawrence Park North,0.24219000339508057,0.0001985851447937128
+150,categorical__neighbourhood_cleansed_Etobicoke West Mall,0.21091000735759735,0.00017293692457333792
+151,categorical__neighbourhood_cleansed_Mount Pleasant East,0.20769700407981873,0.0001703024032793294
+152,categorical__neighbourhood_cleansed_North Riverdale,0.17982900142669678,0.00014745186748345678
+153,categorical__neighbourhood_cleansed_Agincourt North,0.17474600672721863,0.0001432840355158635
+154,skewed__missingindicator_minimum_nights,0.15483200550079346,0.00012695543086028362
+155,categorical__neighbourhood_cleansed_Englemount-Lawrence,0.1503719985485077,0.00012329842142973408
+156,numeric__amenities_missing,0.0,0.0
+157,numeric__missingindicator_review_scores_rating,0.0,0.0
+158,numeric__maximum_nights_unlimited,0.0,0.0
+159,numeric__missingindicator_bedrooms,0.0,0.0
+160,numeric__bathroom_missing,0.0,0.0
+161,categorical__neighbourhood_cleansed_Cliffcrest,0.0,0.0
+162,categorical__neighbourhood_cleansed_Briar Hill-Belgravia,0.0,0.0
+163,categorical__neighbourhood_cleansed_Blake-Jones,0.0,0.0
+164,categorical__neighbourhood_cleansed_Bedford Park-Nortown,0.0,0.0
+165,categorical__neighbourhood_cleansed_Beechborough-Greenbrook,0.0,0.0
+166,categorical__neighbourhood_cleansed_Brookhaven-Amesbury,0.0,0.0
+167,categorical__neighbourhood_cleansed_Centennial Scarborough,0.0,0.0
+168,categorical__neighbourhood_cleansed_Casa Loma,0.0,0.0
+169,categorical__neighbourhood_cleansed_Bridle Path-Sunnybrook-York Mills,0.0,0.0
+170,numeric__missingindicator_bedrooms_per_guest,0.0,0.0
+171,numeric__missingindicator_bathrooms_per_guest,0.0,0.0
+172,numeric__missingindicator_is_private_bathroom,0.0,0.0
+173,numeric__missingindicator_review_scores_location,0.0,0.0
+174,numeric__missingindicator_review_scores_value,0.0,0.0
+175,numeric__missingindicator_bathroom_count,0.0,0.0
+176,numeric__missingindicator_is_shared_bathroom,0.0,0.0
+177,numeric__missingindicator_review_scores_cleanliness,0.0,0.0
+178,numeric__missingindicator_review_scores_checkin,0.0,0.0
+179,numeric__missingindicator_review_scores_accuracy,0.0,0.0
+180,numeric__missingindicator_review_scores_communication,0.0,0.0
+181,categorical__neighbourhood_cleansed_Banbury-Don Mills,0.0,0.0
+182,categorical__neighbourhood_cleansed_Bathurst Manor,0.0,0.0
+183,categorical__neighbourhood_cleansed_Bayview Village,0.0,0.0
+184,categorical__neighbourhood_cleansed_Bayview Woods-Steeles,0.0,0.0
+185,categorical__neighbourhood_cleansed_Eringate-Centennial-West Deane,0.0,0.0
+186,categorical__neighbourhood_cleansed_Elms-Old Rexdale,0.0,0.0
+187,categorical__neighbourhood_cleansed_Eglinton East,0.0,0.0
+188,categorical__neighbourhood_cleansed_Edenbridge-Humber Valley,0.0,0.0
+189,categorical__neighbourhood_cleansed_Dufferin Grove,0.0,0.0
+190,categorical__neighbourhood_cleansed_East End-Danforth,0.0,0.0
+191,categorical__neighbourhood_cleansed_Clanton Park,0.0,0.0
+192,categorical__neighbourhood_cleansed_Don Valley Village,0.0,0.0
+193,categorical__neighbourhood_cleansed_Scarborough Village,0.0,0.0
+194,categorical__neighbourhood_cleansed_Runnymede-Bloor West Village,0.0,0.0
+195,categorical__neighbourhood_cleansed_Rosedale-Moore Park,0.0,0.0
+196,categorical__neighbourhood_cleansed_Morningside,0.0,0.0
+197,categorical__neighbourhood_cleansed_Milliken,0.0,0.0
+198,categorical__neighbourhood_cleansed_New Toronto,0.0,0.0
+199,categorical__neighbourhood_cleansed_Newtonbrook West,0.0,0.0
+200,categorical__neighbourhood_cleansed_Flemingdon Park,0.0,0.0
+201,categorical__neighbourhood_cleansed_Humbermede,0.0,0.0
+202,categorical__neighbourhood_cleansed_Humewood-Cedarvale,0.0,0.0
+203,categorical__neighbourhood_cleansed_Humber Heights-Westmount,0.0,0.0
+204,categorical__neighbourhood_cleansed_Humber Summit,0.0,0.0
+205,categorical__neighbourhood_cleansed_Hillcrest Village,0.0,0.0
+206,categorical__neighbourhood_cleansed_Forest Hill South,0.0,0.0
+207,categorical__neighbourhood_cleansed_Kingsview Village-The Westway,0.0,0.0
+208,categorical__neighbourhood_cleansed_Keelesdale-Eglinton West,0.0,0.0
+209,categorical__neighbourhood_cleansed_Lansing-Westgate,0.0,0.0
+210,categorical__neighbourhood_cleansed_Lambton Baby Point,0.0,0.0
+211,categorical__neighbourhood_cleansed_L'Amoreaux,0.0,0.0
+212,categorical__neighbourhood_cleansed_Leaside-Bennington,0.0,0.0
+213,categorical__neighbourhood_cleansed_Long Branch,0.0,0.0
+214,categorical__neighbourhood_cleansed_Malvern,0.0,0.0
+215,categorical__neighbourhood_cleansed_Maple Leaf,0.0,0.0
+216,categorical__neighbourhood_cleansed_Markland Wood,0.0,0.0
+217,categorical__neighbourhood_cleansed_Guildwood,0.0,0.0
+218,categorical__neighbourhood_cleansed_Glenfield-Jane Heights,0.0,0.0
+219,categorical__neighbourhood_cleansed_Greenwood-Coxwell,0.0,0.0
+220,categorical__neighbourhood_cleansed_Rexdale-Kipling,0.0,0.0
+221,categorical__neighbourhood_cleansed_Playter Estates-Danforth,0.0,0.0
+222,categorical__neighbourhood_cleansed_Pelmo Park-Humberlea,0.0,0.0
+223,categorical__neighbourhood_cleansed_Pleasant View,0.0,0.0
+224,categorical__neighbourhood_cleansed_Oakridge,0.0,0.0
+225,categorical__neighbourhood_cleansed_Mount Pleasant West,0.0,0.0
+226,categorical__neighbourhood_cleansed_Mount Olive-Silverstone-Jamestown,0.0,0.0
+227,categorical__neighbourhood_cleansed_Mount Dennis,0.0,0.0
+228,categorical__neighbourhood_cleansed_Tam O'Shanter-Sullivan,0.0,0.0
+229,categorical__neighbourhood_cleansed_Steeles,0.0,0.0
+230,categorical__neighbourhood_cleansed_Taylor-Massey,0.0,0.0
+231,categorical__neighbourhood_cleansed_West Hill,0.0,0.0
+232,categorical__neighbourhood_cleansed_West Humber-Clairville,0.0,0.0
+233,categorical__neighbourhood_cleansed_Yorkdale-Glen Park,0.0,0.0
+234,categorical__neighbourhood_cleansed_Woodbine-Lumsden,0.0,0.0
+235,categorical__neighbourhood_cleansed_Westminster-Branson,0.0,0.0
+236,categorical__neighbourhood_cleansed_Willowridge-Martingrove-Richview,0.0,0.0
+237,categorical__neighbourhood_cleansed_Thistletown-Beaumond Heights,0.0,0.0
+238,categorical__neighbourhood_cleansed_Thorncliffe Park,0.0,0.0
+239,categorical__property_type_Entire guesthouse,0.0,0.0
+240,categorical__property_type_Entire serviced apartment,0.0,0.0
+241,categorical__property_type_Private room in guesthouse,0.0,0.0
+242,categorical__property_type_Private room in bed and breakfast,0.0,0.0
+243,categorical__property_type_Entire place,0.0,0.0
+244,categorical__property_type_Room in boutique hotel,0.0,0.0
+245,categorical__room_type_Hotel room,0.0,0.0
+246,categorical__property_type_Tiny home,0.0,0.0
+247,categorical__property_type_Private room in villa,0.0,0.0
+248,categorical__room_type_Shared room,0.0,0.0

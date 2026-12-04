@@ -1,0 +1,33 @@
+bathrooms_text,count
+1 bath,10512
+2 baths,3043
+1 private bath,2744
+1 shared bath,2739
+1.5 baths,889
+2.5 baths,501
+1.5 shared baths,331
+2 shared baths,307
+3 baths,299
+3.5 baths,212
+4 baths,73
+4.5 baths,70
+Shared half-bath,49
+0 shared baths,42
+Missing,42
+2.5 shared baths,38
+0 baths,31
+5 baths,26
+3 shared baths,19
+Private half-bath,18
+5.5 baths,15
+6 baths,15
+Half-bath,10
+7 baths,8
+6.5 baths,5
+4 shared baths,3
+3.5 shared baths,3
+9 baths,2
+20 baths,1
+8.5 baths,1
+10 baths,1
+7.5 baths,1

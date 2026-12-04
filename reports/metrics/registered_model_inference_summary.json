@@ -1,0 +1,37 @@
+{
+    "status": "SUCCESS",
+    "model_uri": "models:/StayWise-Airbnb-Price-Predictor@champion",
+    "test_rows_verified": 20,
+    "synthetic_listings_predicted": 3,
+    "all_predictions_finite": true,
+    "all_example_predictions_positive": true,
+    "original_registered_predictions_match": true,
+    "raw_input_features": 31,
+    "manual_preprocessing_required": false,
+    "predictions": [
+        {
+            "scenario": "Budget private room",
+            "room_type": "Private room",
+            "accommodates": 1.0,
+            "bedrooms": 1.0,
+            "number_of_reviews": 0.0,
+            "predicted_nightly_price": 157.29
+        },
+        {
+            "scenario": "Two-bedroom apartment",
+            "room_type": "Entire home/apt",
+            "accommodates": 4.0,
+            "bedrooms": 2.0,
+            "number_of_reviews": 0.0,
+            "predicted_nightly_price": 364.31
+        },
+        {
+            "scenario": "Four-bedroom premium home",
+            "room_type": "Entire home/apt",
+            "accommodates": 8.0,
+            "bedrooms": 4.0,
+            "number_of_reviews": 0.0,
+            "predicted_nightly_price": 1051.98
+        }
+    ]
+}

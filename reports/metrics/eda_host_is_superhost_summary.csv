@@ -1,0 +1,3 @@
+host_is_superhost,total_listings,priced_listings,mean_price,median_price,min_price,max_price,price_coverage_percentage
+f,14160,9835,233.7631,148.02,17.31,9049.1,69.4562
+t,7890,6925,247.7309,179.0,27.13,5357.33,87.7693

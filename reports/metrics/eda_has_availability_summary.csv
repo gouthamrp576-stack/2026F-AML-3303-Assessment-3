@@ -1,0 +1,4 @@
+has_availability,total_listings,priced_listings,mean_price,median_price,min_price,max_price,price_coverage_percentage
+t,21837,16707,239.2201,160.75,17.31,9049.1,76.5078
+Missing,150,5,122.138,114.22,41.9,207.0,3.3333
+f,63,48,361.1654,327.0,76.1,1106.1,76.1905

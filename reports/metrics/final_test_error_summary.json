@@ -1,0 +1,16 @@
+{
+    "total_test_predictions": 2517,
+    "predictions_within_25": 1159,
+    "predictions_within_50": 1669,
+    "predictions_within_100": 2112,
+    "within_25_percentage": 46.04688120778705,
+    "within_50_percentage": 66.30909813269766,
+    "within_100_percentage": 83.90941597139452,
+    "median_absolute_error": 28.7152847285102,
+    "p90_absolute_error": 141.42241452666224,
+    "p95_absolute_error": 218.63332767024534,
+    "p99_absolute_error": 593.6974974661802,
+    "maximum_absolute_error": 7764.837222289791,
+    "overpredicted_listings": 1346,
+    "underpredicted_listings": 1171
+}

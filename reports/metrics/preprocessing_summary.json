@@ -1,0 +1,91 @@
+{
+    "training_raw_shape": [
+        11750,
+        31
+    ],
+    "validation_raw_shape": [
+        2493,
+        31
+    ],
+    "testing_raw_shape": [
+        2517,
+        31
+    ],
+    "training_transformed_shape": [
+        11750,
+        248
+    ],
+    "validation_transformed_shape": [
+        2493,
+        248
+    ],
+    "testing_transformed_shape": [
+        2517,
+        248
+    ],
+    "total_transformed_features": 248,
+    "remaining_training_missing_values": 0,
+    "remaining_validation_missing_values": 0,
+    "remaining_testing_missing_values": 0,
+    "all_outputs_finite": true,
+    "consistent_feature_dimensions": true,
+    "preprocessing_fit_data": "training_only",
+    "numeric_imputation": "median",
+    "missing_indicators": true,
+    "numeric_scaling": "StandardScaler",
+    "categorical_encoding": "OneHotEncoder",
+    "minimum_category_frequency": 10,
+    "unknown_category_handling": "infrequent_if_exist",
+    "predictor_outlier_handling": "Training-only quantile clipping and log1p transformation for selected skewed numerical features",
+    "clipping_boundaries": [
+        {
+            "feature": "host_listings_count",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 1.0,
+            "upper_bound": 167.0
+        },
+        {
+            "feature": "minimum_nights",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 1.0,
+            "upper_bound": 90.0
+        },
+        {
+            "feature": "maximum_nights",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 10.0,
+            "upper_bound": 1125.0
+        },
+        {
+            "feature": "number_of_reviews",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 0.0,
+            "upper_bound": 340.0
+        },
+        {
+            "feature": "number_of_reviews_ltm",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 0.0,
+            "upper_bound": 67.0
+        },
+        {
+            "feature": "number_of_reviews_l30d",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 0.0,
+            "upper_bound": 9.0
+        },
+        {
+            "feature": "reviews_per_month",
+            "lower_quantile": 0.01,
+            "upper_quantile": 0.99,
+            "lower_bound": 0.0,
+            "upper_bound": 8.05
+        }
+    ]
+}

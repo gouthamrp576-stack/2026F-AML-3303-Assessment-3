@@ -1,0 +1,4 @@
+scenario,room_type,accommodates,bedrooms,number_of_reviews,predicted_nightly_price
+Budget private room,Private room,1.0,1.0,0.0,157.29
+Two-bedroom apartment,Entire home/apt,4.0,2.0,0.0,364.31
+Four-bedroom premium home,Entire home/apt,8.0,4.0,0.0,1051.98
